@@ -1,0 +1,34 @@
+@if (!hasUser()) {
+  <!-- User Selection / Onboarding Screen -->
+  <div class="min-h-screen flex items-center justify-center p-4">
+    <div class="glass-card max-w-md w-full p-8 text-center">
+      <h1 class="text-4xl font-bold mb-2 text-brand-teal">PayTrack</h1>
+      <p class="text-white/60 mb-8">Your personal lesson payment tracker</p>
+      
+      <form (submit)="saveUser($event)" class="space-y-4">
+        <div class="text-left">
+          <label class="block text-sm font-medium text-white/80 mb-1">What's your name?</label>
+          <input 
+            type="text" 
+            [(ngModel)]="userNameInput" 
+            name="userName"
+            class="input-field" 
+            placeholder="e.g Your name"
+            required>
+        </div>
+        <button type="submit" class="btn-primary w-full" [disabled]="!userNameInput.trim()">
+          Get Started
+        </button>
+      </form>
+    </div>
+  </div>
+} @else {
+  <!-- Main App Shell -->
+  <div class="min-h-screen flex flex-col">
+    <app-navbar></app-navbar>
+    
+    <main class="flex-grow container mx-auto px-4 py-8 max-w-4xl">
+      <router-outlet></router-outlet>
+    </main>
+  </div>
+}

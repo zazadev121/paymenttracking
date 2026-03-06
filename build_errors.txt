@@ -1,0 +1,53 @@
+[33m❯[39m Building...
+[32m✔[39m Building...
+Application bundle generation failed. [1.639 seconds] - 2026-03-06T12:07:46.498Z
+
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2305: Module '"../models/app.models"' has no exported member 'Plan'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/core/services/session.service.ts:2:9:
+[37m      2 │ import { [32mPlan[37m, SessionDay, SessionLog } from '../models/app.models';
+        ╵          [32m~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2724: '"../models/app.models"' has no exported member named 'SessionDay'. Did you mean 'Session'?[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/core/services/session.service.ts:2:15:
+[37m      2 │ import { Plan, [32mSessionDay[37m, SessionLog } from '../models/app.models';
+        ╵                [32m~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2724: '"../models/app.models"' has no exported member named 'SessionLog'. Did you mean 'Session'?[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/core/services/session.service.ts:2:27:
+[37m      2 │ import { Plan, SessionDay, [32mSessionLog[37m } from '../models/app.models';
+        ╵                            [32m~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 'd' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/core/services/session.service.ts:32:43:
+[37m      32 │     const validDays = plan.sessionDays.map([32md[37m => dayMap[d]);
+         ╵                                            [32m^[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS7006: Parameter 's' implicitly has an 'any' type.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/core/services/session.service.ts:80:35:
+[37m      80 │     return plan.sessionsLog.filter([32ms[37m =>
+         ╵                                    [32m^[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mTS2724: '"../../core/models/app.models"' has no exported member named 'SessionDay'. Did you mean 'Session'?[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/plan-create/plan-create.ts:6:9:
+[37m      6 │ import { [32mSessionDay[37m } from '../../core/models/app.models';
+        ╵          [32m~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG8002: Can't bind to 'routerLink' since it isn't a known property of 'button'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/settings/settings.component.ts:60:26:
+[37m      60 │ ...   <button [32m[routerLink]="['/plan', plan.id, 'edit']"[37m class="p-2...
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
